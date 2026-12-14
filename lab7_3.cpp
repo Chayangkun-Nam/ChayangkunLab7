@@ -1,6 +1,34 @@
 #include <iostream>
+#include <cmath>
 
 using namespace std;
+
+double deg2rad(double x){
+    return x * M_PI/180;
+}
+
+double rad2deg(double y){
+    return y*180/M_PI;
+}
+
+double findXComponent(double a,double b,double c,double d){
+    return a * cos(c) + b * cos(d);
+}
+
+double findYComponent(double aa,double bb,double cc,double dd){
+    return aa * sin(cc) + bb * sin(dd);
+}
+
+double pythagoras(double f ,double g){
+    return sqrt(pow(f, 2) + pow(g, 2));
+}
+
+void showResult(double z,double yz){
+    cout << "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n";
+    cout << "Length of the resultant vector = " << z << "\n";
+    cout << "Direction of the resultant vector (deg) = " << yz << "\n";
+    cout << "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%";
+}
 
 int main(){
     double l1,l2,a1,a2,xcomp,ycomp,result_vec_length,result_vec_direction;
